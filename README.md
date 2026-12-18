@@ -1,0 +1,23 @@
+# Hi, I'm Harish Rao Yadagiri
+
+I'm a data engineer who builds pipelines, data models and the dashboards that sit on top of them. I work at Tiruven Inc, and before that I was a software engineer at Wipro. I have an M.S. in Business Analytics and Information Systems from the University of South Florida.
+
+## Projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[Climate Data Pipeline](https://github.com/harishraoy/climate-data-pipeline)** | Ingests hourly weather for 11 US cities, models it into a star schema, checks data quality and serves a dashboard | Python, dbt, DuckDB, Docker, GitHub Actions, Streamlit |
+
+## Toolbox
+
+- **Languages:** Python, SQL, R
+- **Data engineering:** dbt, PySpark, Databricks, Snowflake, Azure Data Factory, GCP Dataform
+- **Databases:** PostgreSQL, MySQL, Oracle, MongoDB, DuckDB, SQLite
+- **Analytics:** Tableau, Power BI, Looker Studio, Streamlit
+- **Platform:** AWS (S3, EC2, Redshift), Azure, Docker, Git, GitHub Actions, Ansible
+
+**Certifications:** Databricks Generative AI Fundamentals, Salesforce AI Associate
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/harishrao0724/)
