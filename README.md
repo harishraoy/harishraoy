@@ -7,6 +7,7 @@ I'm a data engineer who builds pipelines, data models and the dashboards that si
 | Project | What it does | Built with |
 | --- | --- | --- |
 | **[Climate Data Pipeline](https://github.com/harishraoy/climate-data-pipeline)** | Ingests hourly weather for 11 US cities, models it into a star schema, checks data quality and serves a dashboard | Python, dbt, DuckDB, Docker, GitHub Actions, Streamlit |
+| **[OpenRecipes](https://github.com/harishraoy/OpenRecipes)** | Android app that ranks recipes by how many of the ingredients you already have | Kotlin, Jetpack Compose, Material 3 |
 
 ## Toolbox
 
