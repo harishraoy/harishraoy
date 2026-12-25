@@ -9,6 +9,7 @@ I'm a data engineer who builds pipelines, data models and the dashboards that si
 | **[Climate Data Pipeline](https://github.com/harishraoy/climate-data-pipeline)** | Ingests hourly weather for 11 US cities, models it into a star schema, checks data quality and serves a dashboard | Python, dbt, DuckDB, Docker, GitHub Actions, Streamlit |
 | **[OpenRecipes](https://github.com/harishraoy/OpenRecipes)** | Android app that ranks recipes by how many of the ingredients you already have | Kotlin, Jetpack Compose, Material 3 |
 | **[Ask AI Buffett](https://github.com/harishraoy/Ask-AI-Buffett)** | Chatbot that answers value-investing questions using live market data | Python, Gemini API, yfinance, Streamlit |
+| **[Jarvis](https://github.com/harishraoy/jarvis)** | Push-to-talk voice assistant with on-device speech recognition | Python, FastAPI, WebSockets, React, TypeScript, Whisper |
 
 ## Toolbox
 
