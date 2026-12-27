@@ -10,6 +10,7 @@ I'm a data engineer who builds pipelines, data models and the dashboards that si
 | **[OpenRecipes](https://github.com/harishraoy/OpenRecipes)** | Android app that ranks recipes by how many of the ingredients you already have | Kotlin, Jetpack Compose, Material 3 |
 | **[Ask AI Buffett](https://github.com/harishraoy/Ask-AI-Buffett)** | Chatbot that answers value-investing questions using live market data | Python, Gemini API, yfinance, Streamlit |
 | **[Jarvis](https://github.com/harishraoy/jarvis)** | Push-to-talk voice assistant with on-device speech recognition | Python, FastAPI, WebSockets, React, TypeScript, Whisper |
+| **[Knuckle Highway](https://github.com/harishraoy/knuckle-highway)** | Pseudo-3D motorcycle racing game with no dependencies or asset files | JavaScript, Canvas, Web Audio |
 
 ## Toolbox
 
